@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* @theme{
+   
+        --deepBlue: "#02042a",
+        --lightBlue: "#2b84ea",
+        --lightBlue300: "#4b94ed",
+        --lightBlue500: "#0b72e7",
+        --greenLight: "#61cea6",
+        --grayText: "#818597",
+        --lightGray: "#e2e2e2",
+        --grayBlue: "#344a6c",
+        --deepBlueHead: "#162f56",
+        --ray2: "#525a76",
+      
+
+} */
+
+.classAnimation{
+  animation: scrolling 3s infinite linear;
+}
+
+@keyframes scrolling {
+  0%{
+    transform: translateY(0px);
+  }
+  100%{
+    transform: translateY(-50px);
+  }
+
+}
+
+.line{
+        background: #61cea6;
+        width: 30px;
+        height: 8px;
+}
